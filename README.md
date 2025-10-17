@@ -195,25 +195,27 @@ Projeto desenvolvido para a disciplina de **Programação para Internet II**
 ## 📸 Prints dos Testes no Postman
 
 ### 1. POST - Cadastrar Produto
-![Cadastrar Produto](prints/01-post-cadastrar.png)
+<img width="1059" height="777" alt="Captura de tela 2025-10-16 131048" src="https://github.com/user-attachments/assets/598dc29c-a138-4d7b-8a4d-1c6f1be2e3f7" />
+<img width="1065" height="819" alt="Captura de tela 2025-10-16 131432" src="https://github.com/user-attachments/assets/e0a99255-0e6e-49d2-a3f4-30ef8f331ac4" />
+<img width="1068" height="854" alt="Captura de tela 2025-10-16 131521" src="https://github.com/user-attachments/assets/148764b5-42c0-4cf3-8aea-50a737a77252" />
 
 ### 2. GET - Listar Todos os Produtos
-![Listar Produtos](prints/02-get-listar.png)
+<img width="1060" height="910" alt="Captura de tela 2025-10-16 131959" src="https://github.com/user-attachments/assets/5e03d9bb-968a-4179-9392-953a572078b3" />
 
 ### 3. GET - Buscar Produto por ID
-![Buscar por ID](prints/03-get-buscar-id.png)
+<img width="1060" height="812" alt="Captura de tela 2025-10-16 132133" src="https://github.com/user-attachments/assets/4cc68343-76c4-444d-833f-11a044f8d3b3" />
 
 ### 4. PUT - Atualizar Todos os Dados
-![Atualizar PUT](prints/04-put-atualizar.png)
+<img width="1065" height="831" alt="Captura de tela 2025-10-16 164657" src="https://github.com/user-attachments/assets/d61a668d-644d-4e7b-87d0-90f4bf223fa9" />
 
 ### 5. PATCH - Atualizar Parcialmente
-![Atualizar PATCH](prints/05-patch-atualizar-parcial.png)
+<img width="1064" height="873" alt="Captura de tela 2025-10-16 165002" src="https://github.com/user-attachments/assets/7c9ec9c6-f9ec-4b2a-93a7-360ddebe4b4d" />
 
 ### 6. DELETE - Excluir Produto
-![Excluir Produto](prints/06-delete-excluir.png)
+<img width="1063" height="738" alt="Captura de tela 2025-10-16 212849" src="https://github.com/user-attachments/assets/2957f27c-7ed7-4d08-a040-c1c0e4e4918d" />
 
 ### 7. Erro 404 - Produto Não Encontrado
-![Erro 404](prints/07-erro-404.png)
+<img width="1060" height="760" alt="Captura de tela 2025-10-16 165806" src="https://github.com/user-attachments/assets/1037ae9b-f55c-4f1f-8827-11969215b97f" />
 
 ### 8. Erro 400 - Dados Inválidos
-![Erro 400](prints/08-erro-400.png)# aula_08_pi2_2025
+<img width="1069" height="817" alt="Captura de tela 2025-10-16 170146" src="https://github.com/user-attachments/assets/112a84a3-f483-438d-9fa6-1eafb0fd642a" />
